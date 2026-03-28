@@ -1,0 +1,2 @@
+ALTER TABLE tasks
+ADD COLUMN IF NOT EXISTS target_clip_duration_seconds INTEGER NOT NULL DEFAULT 30;
